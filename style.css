@@ -1,11 +1,11 @@
 :root {
-  --ink: #1f2a33;
+  --ink: #245b45;
   --paper: #f4f3ee;
   --card: #ffffff;
   --line: #c9ccc4;
-  --signal: #f2b705;
-  --green: #1f6b4a;
-  --alert: #a32121;
+  --signal: #dce5dc;
+  --green: #87baa4;
+  --alert: #66736b;
   --radius: 4px;
 }
 * { box-sizing: border-box; }
